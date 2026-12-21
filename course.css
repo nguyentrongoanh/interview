@@ -1,0 +1,78 @@
+/* Repository curriculum */
+.herorepo,.repotag,.repocap,.source,.coursebar,.repolist,.repobottom{display:flex;align-items:center;gap:8px}
+.herorepo,.repotag{display:inline-flex;max-width:100%;overflow-wrap:anywhere}
+.herorepo{margin-top:15px;color:#d4e1d4;line-height:1.55;font-size:1rem}
+.quietlink{font-size:.94rem;font-weight:600;color:#ebf2e9}
+.herorepo:hover,.quietlink:hover{color:var(--lime)}
+.sourcebox .paneltop>svg,.repocard svg{color:#465349}
+.repotag{font-size:.9rem;font-weight:600;letter-spacing:-.01em;color:#326009;line-height:1.45}
+.repotag:hover,.quietlink:hover,.herorepo:hover,.source:hover b{text-decoration:underline;text-underline-offset:3px}
+.repocap,.repobottom{justify-content:space-between}
+.repocap{gap:4px;flex-wrap:wrap;margin:1.12rem 0 .55rem}
+.revision,.repobottom code{font:500 .79rem/1.4 ui-monospace,"SFMono-Regular",Consolas,monospace;letter-spacing:.014em;background:#f1f3f1;color:#5c665e;padding:3px 7px;border-radius:5px}
+.source{font-size:.94rem;gap:12px;line-height:1.4;padding:12px 0;border-top:1px solid #ebeeeb}
+.source:last-child{padding-bottom:0}
+.source b{display:block;font-weight:580;overflow-wrap:anywhere}
+.source small{display:block;font-size:.83rem;color:var(--sub);margin-top:2px;overflow-wrap:anywhere}
+.source>svg{color:#77857a}
+.source:hover{color:var(--green)}
+.outcome .eyebrow{color:#456628}
+.coursebar,.repolist{gap:16px 24px;flex-wrap:wrap}
+.coursebar{margin:0 0 4px}
+.coursebar>.textlink{gap:7px}
+.stageitem b,.weekrow b{font-weight:600}
+.stageitem .weekno,.weekrow .weekno{font-variant-numeric:tabular-nums}
+.stagegoal{background:#f5f8f2;border-left:3px solid #94ba62;padding:12px 16px;margin-bottom:12px;color:#3f543b}
+.block{scroll-margin-top:1.5rem}
+.requirement{border-top:1px solid var(--line);padding:1.45rem 0;margin-top:0}
+.requirement:first-of-type{margin-top:1.35rem}
+.requirement:last-child{padding-bottom:4px}
+.requirement .apart{flex-wrap:wrap;gap:8px}
+.requirement p{max-width:860px}
+.repolist{gap:10px;margin-top:14px}
+.repolist .repotag{background:#f2f6ed;border-radius:7px;font-size:.86rem;padding:6px 10px}
+.repolist .textlink{margin-left:auto}
+.repocard{display:flex;flex-direction:column}
+.repocard[hidden]{display:none}
+.repocard h3{margin-top:16px}
+.repocard p{flex:1;margin-bottom:1.35rem}
+.repocard:hover{border-color:#aac391;box-shadow:0 3px 14px #1f43240b}
+.spacetop{margin-top:1.32rem}
+.steps{padding-left:1.3em;margin-bottom:0}
+.steps li{padding-left:.35em;margin-top:.86rem;color:#4b564d;line-height:1.65}
+.steps li::marker{color:var(--green);font-weight:600}
+.setup pre{padding:14px 16px;font-size:.86rem;white-space:pre-wrap;overflow-wrap:anywhere}
+.setup pre code{white-space:pre-wrap}
+.setup .code:last-child{margin-bottom:0}
+.setup .over{letter-spacing:.08em}
+.hint .source{margin-top:13px;border-color:#dce4d4}
+main>.over{margin-bottom:.6rem}
+.pile .work p{color:#48564c}
+.pile .work h2.spacetop{margin-top:.65rem}
+@media(max-width:1020px){.block{scroll-margin-top:84px}}
+@media(max-width:640px){
+ .herorepo{font-size:.85rem;margin-top:17px;position:relative;width:100%}
+ .herotext .eyebrow{flex-wrap:wrap;row-gap:2px}.coursehero .herotext{width:100%}
+ .coursehero .actions{row-gap:15px}.coursehero .btn{padding-inline:16px}
+ .quietlink{font-size:.87rem}
+ .coursebar{gap:11px 17px}.coursebar b{font-size:.92rem}
+ .weekrow>svg,.stageitem>svg,.stageitem .sym{display:none}
+ .stageitem .weekno{max-width:64px;text-align:right}
+ .weekrow .weekno,.weekrow .tag,.stageitem .weekno{font-size:.78rem}
+ .weekrow .tag{padding:4px 6px}
+ .weekrow,.stageitem{font-size:.95rem}
+ .row small{font-size:.85rem}
+ .repolist .textlink{margin-left:0}
+ .block summary{gap:11px}.block summary strong{font-size:1.04rem}
+ .setup pre{font-size:.81rem}
+ .requirement{padding:1.18rem 0}
+ .repolist .repotag{font-size:.8rem}
+ .herorepo,.source,.repotag{overflow-wrap:anywhere}
+}
+.checkcard .over{color:#4b6c30}
+.checkcard .hint{margin-top:14px}
+.checkcard .hint+.hint{margin-top:8px}
+.checkcard .samplecase{padding:13px 16px;background:#f2f5f2;border-radius:8px;color:#18281b;font:500 .97rem/1.6 ui-monospace,"SFMono-Regular",Consolas,monospace}
+.checkcard .hint p{line-height:1.65}
+.work .checkcard{margin-top:1.6rem;border-top:1px solid var(--line)}
+.work .checkcard +h3{margin-top:1.6rem}
