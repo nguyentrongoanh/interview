@@ -1,0 +1,75 @@
+/* Integrated curriculum */
+:root{--sub:#535e57;--green:#355f10;--ink:#17211a}
+body{line-height:1.57}
+p{line-height:1.68}
+h1,h2,h3,.block summary strong{line-height:1.32;letter-spacing:-.023em}
+h1{font-size:clamp(1.58rem,2.5vw,2.15rem)}
+header{align-items:center;gap:1rem}
+header>div{min-width:0}
+header p{max-width:825px}
+#side{padding-top:26px}
+#side nav a,.sbase a{font-size:.94rem;gap:11px}
+#side .brand{margin-inline:7px;margin-bottom:27px}
+.brand small{font-size:.76rem;line-height:1.4;letter-spacing:0}
+#side nav{gap:4px}
+.herotext h2{line-height:1.18;letter-spacing:-.035em;text-wrap:balance}
+.herotext p{font-size:.98rem;line-height:1.55;max-width:100%}
+.herotext .actions{margin-top:21px}
+.hero{min-height:258px}
+.rail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:15px;background:white;margin:20px auto;padding:18px 0}
+.railitem{display:flex;align-items:center;justify-content:center;gap:17px;line-height:1.4;color:#263626}
+.railitem:hover{color:var(--green)}
+.railitem svg{color:#51831a}
+.railitem+.railitem{border-left:1px solid var(--line)}
+.railitem b{font-size:1.14rem;font-weight:650;letter-spacing:-.025em}
+.railitem small{display:block;font-size:.88rem;color:var(--sub);margin-top:2px}
+.rail+.dash{margin-bottom:24px}
+.outcome{background:linear-gradient(110deg,#f7fbf1,white);border-color:#d6e4c7}
+.sectiongap,.pile,.dash{scroll-margin-top:15px}
+.panel p+.actions:empty{display:none}
+.panel .over{font-size:.74rem;line-height:1.6}
+code,pre,.code pre,.code pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.code pre{font-size:.86rem;padding:14px;line-height:1.7}
+.code:last-child{margin-bottom:0}
+.refitem{margin-top:17px;border-top:1px solid #ecf0eb;padding-top:14px}
+.refitem p{margin-top:3px}
+.check input[type=radio]{appearance:auto;width:18px;height:18px;min-width:18px;min-height:18px;margin:0;flex:none;accent-color:#4a771b;cursor:pointer}
+label.check{line-height:1.5;cursor:pointer}
+input[type=radio]:disabled{cursor:default}
+.tag.green[href]:hover{background:#d4e8bd}
+.panel summary{line-height:1.55}
+.panel .notes{margin-top:0}
+.crumb{overflow-wrap:anywhere;line-height:1.55}
+.setup .over{letter-spacing:.045em}
+#notice{line-height:1.5}
+textarea{line-height:1.58}
+.cardlist .panel+.panel{margin-top:12px}
+.actions,.repolist,.coursebar,.paneltop{row-gap:11px}
+@media(max-width:1180px){
+ .brand small{font-size:.72rem}.hero{min-height:248px}
+}
+@media(max-width:1020px){.brand small{font-size:.78rem}.railitem{gap:10px}}
+@media(max-width:815px){
+ .railitem b{font-size:1rem}.railitem small{font-size:.79rem}
+ .railitem svg{width:17px}.hero{min-height:235px}
+}
+@media(max-width:640px){
+ .hero{min-height:0}.coursehero .herotext h2{font-size:1.68rem;line-height:1.22;max-width:70%}
+ .herotext p{font-size:.93rem;line-height:1.55;margin-top:17px}.herotext .actions{gap:12px 16px}
+ .rail{margin:14px auto;padding:13px 0;border-radius:12px}
+ .railitem{padding-inline:5px;text-align:center}.railitem svg{display:none}
+ .railitem small{font-size:.73rem;line-height:1.4}.railitem b{font-size:.95rem}
+ header{gap:12px}.panel .paneltop,.panel .apart{flex-wrap:wrap}
+ .panel .paneltop>h2{font-size:1.15rem}
+ h1{font-size:1.56rem;letter-spacing:-.026em}
+ .row .sym{flex-shrink:0}.lessonrow .time{display:none}
+ .cell small{font-size:.69rem}.cal .flex{flex-wrap:wrap}
+ .herotext .quietlink{font-size:.89rem}
+ .row .tag{white-space:normal;text-align:center;font-size:.76rem}
+ .stageitem .weekno{max-width:59px}
+}
+@media(max-width:380px){
+ .coursehero .herotext h2{max-width:100%}
+ .row:not(.lessonrow) .sym{display:none}
+ .railitem small{font-size:.7rem}
+}
